@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Elevate Media | الصفحة الرسمية</title>
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0a0a;
+            background-image: radial-gradient(circle at 25% 40%, rgba(30, 30, 35, 0.6) 0%, #000000 90%);
+            font-family: 'Cairo', sans-serif;
+            padding: 2rem 1.5rem;
+            min-height: 100vh;
+            color: #ededed;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* بطاقة شخصية - اسود فاخر مع لمسات ذهبية */
+        .profile-card {
+            background: rgba(10, 10, 15, 0.85);
+            backdrop-filter: blur(12px);
+            border-radius: 56px;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 215, 0, 0.15);
+            padding: 2rem 1.8rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255, 215, 0, 0.25);
+            transition: transform 0.2s ease;
+        }
+
+        /* صورة البراند - الشعار */
+        .brand-logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffd966;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5), 0 0 0 4px rgba(0,0,0,0.4);
+            margin-bottom: 1.2rem;
+            background: #1a1a1a;
+        }
+
+        .profile-card h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff 0%, #ffd966 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .username-badge {
+            display: inline-block;
+            background: rgba(255, 217, 102, 0.15);
+            backdrop-filter: blur(4px);
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #ffd966;
+            margin-top: 0.5rem;
+            border: 1px solid rgba(255, 217, 102, 0.3);
+        }
+
+        .bio {
+            color: #b0b0b0;
+            font-weight: 500;
+            margin-top: 0.8rem;
+            font-size: 0.95rem;
+            border-top: 1px solid rgba(255,255,240,0.1);
+            padding-top: 0.8rem;
+        }
+
+        /* عناوين الأقسام - ذهبية */
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.45rem;
+            font-weight: 700;
+            margin: 1.8rem 0 1rem 0;
+            color: #ffd966;
+            border-right: 4px solid #ffd966;
+            padding-right: 1rem;
+        }
+
+        .section-title i {
+            font-size: 1.5rem;
+            color: #ffd966;
+        }
+
+        /* social section - فقط الحسابات */
+        .social-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .social-link {
+            background: rgba(20, 20, 28, 0.8);
+            backdrop-filter: blur(8px);
+            border-radius: 80px;
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+            color: #f0f0f0;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.25s ease;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 217, 102, 0.2);
+        }
+
+        .social-link i {
+            font-size: 2rem;
+            width: 2rem;
+            text-align: center;
+        }
+
+        .social-link span {
+            flex: 1;
+        }
+
+        .social-link .arrow-icon {
+            font-size: 1rem;
+            color: #ffd966;
+            transition: transform 0.2s;
+        }
+
+        .social-link:hover {
+            transform: translateY(-3px);
+            background: rgba(40, 40, 50, 0.9);
+            border-color: rgba(255, 217, 102, 0.6);
+        }
+
+        .social-link:hover .arrow-icon {
+            transform: translateX(5px);
+            color: #ffd966;
+        }
+
+        /* الوان المنصات */
+        .whatsapp i { color: #25D366; }
+        .youtube i { color: #FF0000; }
+        .instagram i { color: #E4405F; }
+        .tiktok i { color: #ffffff; }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #888;
+            background: rgba(0,0,0,0.5);
+            padding: 1rem;
+            border-radius: 40px;
+            border-top: 1px solid rgba(255,217,102,0.2);
+        }
+
+        .demo-note {
+            background: rgba(255, 217, 102, 0.08);
+            border-radius: 28px;
+            padding: 0.8rem;
+            margin-top: 1rem;
+            font-size: 0.75rem;
+            text-align: center;
+            border-right: 3px solid #ffd966;
+            color: #ccc;
+        }
+
+        @media (max-width: 550px) {
+            body {
+                padding: 1.2rem 1rem;
+            }
+            .profile-card h1 {
+                font-size: 1.7rem;
+            }
+            .brand-logo {
+                width: 90px;
+                height: 90px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- بطاقة Elevate Media - اللون الأسود مع الشعار -->
+    <div class="profile-card">
+        <!-- الصورة المطلوبة في الدائرة -->
+        <img class="brand-logo" 
+             src="https://yt3.googleusercontent.com/PucU0TGVuhSHZImiv49vMCUBE6pXLgYUGlkRCTceRVIgoY8PxOcjrju1lYBMPNgl0GrCCVn0k6w=s160-c-k-c0x00ffffff-no-rj" 
+             alt="Elevate Media Logo"
+             onerror="this.onerror=null; this.src='https://placehold.co/160x160/222/ffd966?text=EM';">
+        <h1>Elevate Media</h1>
+        <div class="username-badge">
+            <i class="fas fa-chart-line"></i> @elevate.media11
+        </div>
+        <div class="bio">
+            <i class="fas fa-star-of-life"></i> إبداع رقمي | تسويق | محتوى حصري
+            <br>
+            📱 <strong>تواصل عبر حساباتنا الرسمية</strong>
+        </div>
+    </div>
+
+    <!-- ========= قسم التواصل الاجتماعي فقط ========= -->
+    <div class="section-title">
+        <i class="fab fa-hive"></i>
+        <span>📱 تواصل مع Elevate Media</span>
+    </div>
+    <div class="social-grid">
+        <!-- واتساب -->
+        <a href="#" target="_blank" rel="noopener noreferrer" class="social-link whatsapp">
+            <i class="fab fa-whatsapp"></i>
+            <span>واتساب | تواصل مباشر</span>
+            <i class="fas fa-arrow-left arrow-icon"></i>
+        </a>
+        <!-- يوتيوب -->
+        <a href="#" target="_blank" rel="noopener noreferrer" class="social-link youtube">
+            <i class="fab fa-youtube"></i>
+            <span>يوتيوب | محتوى حصري</span>
+            <i class="fas fa-arrow-left arrow-icon"></i>
+        </a>
+        <!-- انستغرام -->
+        <a href="#" target="_blank" rel="noopener noreferrer" class="social-link instagram">
+            <i class="fab fa-instagram"></i>
+            <span>إنستغرام | إبداع يومي</span>
+            <i class="fas fa-arrow-left arrow-icon"></i>
+        </a>
+        <!-- تيك توك -->
+        <a href="#" target="_blank" rel="noopener noreferrer" class="social-link tiktok">
+            <i class="fab fa-tiktok"></i>
+            <span>تيك توك | فيديوهات قصيرة</span>
+            <i class="fas fa-arrow-left arrow-icon"></i>
+        </a>
+    </div>
+
+    <!-- تذكير تفاعلي -->
+    <div class="demo-note">
+        <i class="fas fa-edit" style="color:#ffd966;"></i> 
+        <strong>صفحة Elevate Media جاهزة:</strong> 
+        <br>✨ تم وضع <strong>الشعار في الدائرة</strong> العلوية، واسم البراند أصبح <strong>Elevate Media</strong>.
+        <br>📍 <strong>للتعديل:</strong> استبدل الروابط (#) بروابطك الفعلية (واتساب، يوتيوب، إنستغرام، تيك توك).
+        <br>🎨 التصميم أسود مع لمسات ذهبية أنيقة.
+    </div>
+
+    <div class="footer-note">
+        <i class="fas fa-link"></i> © 2025 | Elevate Media 
+        &nbsp;|&nbsp; 
+        <i class="fab fa-whatsapp"></i> <i class="fab fa-youtube"></i> <i class="fab fa-instagram"></i> <i class="fab fa-tiktok"></i>
+    </div>
+</div>
+
+</body>
+</html>
